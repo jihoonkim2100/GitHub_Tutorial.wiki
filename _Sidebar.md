@@ -1,7 +1,7 @@
-I am a sidebar!
+Table_of_Contents
 
-* [[Table_of_Contents]]
-   * [[Table_of_Contents#Getting started]]
+* [[Home]]
+   * [[Home#Getting started]]
 * [[1. 저장소의 개요: 저장소 메인 페이지 탐색]]
 * [[2. 이슈 트래커의 기능: 버그, 리포트, 기능 요청, 등의 저장소의 전용 메모장]]
 * [[3. 위키 사용: 프로젝트를 보완하는 문서화 기능, 위키를 생성, 편집, 유지 방법]]
