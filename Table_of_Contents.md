@@ -1,4 +1,6 @@
-Welcome to the GitHub_Tutorial wiki!
+This is the table of contents page of GitHub Tutorial.
+
+# Getting started
 
 ### 1. 저장소의 개요: 저장소 메인 페이지 탐색
 ### 2. 이슈 트래커의 기능: 버그, 리포트, 기능 요청, 등의 저장소의 전용 메모장
